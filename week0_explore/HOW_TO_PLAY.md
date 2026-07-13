@@ -1,7 +1,7 @@
 ## Run the CircleMUD
 
 We can run the CircleMUD on port `4000` with a simple docker compose up:
-
+ 
 ```sh
 cd week0_explore/infrastructure
 docker compose up --build
